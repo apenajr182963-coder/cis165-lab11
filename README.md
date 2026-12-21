@@ -8,25 +8,27 @@ The expected final name order is Alex, Brian, John, Maria, and Zoe, with the ori
 Test 1: Assigned five records
 Input: Alex 1023 3.8, Maria 1044 3.2, John 1001 3.9, Zoe 1066 2.7, Brian 1033 3.6  
 Expected: Alex 1023 3.8, Brian 1033 3.6, John 1001 3.9, Maria 1044 3.2, Zoe 1066 2.7
+Actual: Same
+Result: Same
 
 Test 2: Already sorted record
 Input: Alex 1023 3.8, Brian 1033 3.6, John 1001 3.9, Maria 1044 3.2, Zoe 1066 2.7
 Expected: Same
-Actual:
-Result:
+Actual: Same
+Result: Same
 
 
 Test 3: Reversed alphabetical order
 Input: Zoe 1066 2.7, Maria 1044 3.2, John 1001 3.9, Brian 1033 3.6, Alex 1023 3.8
 Expected: Alex 1023 3.8, Brian 1033 3.6, John 1001 3.9, Maria 1044 3.2, Zoe 1066 2.7
-Actual:
-Result:
+Actual: Same
+Result: Same
 
 Test 4: My own records
 Inputs: Oliver 2050 3.4, Emma 2070 3.9, Lucas 2010 3.1, Ava 2090 3.7, Noah 2030 3.5
 Expected: Ava 2090 3.7, Emma 2070 3.9, Lucas 2010 3.1, Noah 2030 3.5, Oliver 2050 3.4
-Actual:
-Result:
+Actual: Same
+Result: Same
 
 Code Explanation
 1. How do you read the three fields and keep each record together?
